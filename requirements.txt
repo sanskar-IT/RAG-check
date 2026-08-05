@@ -1,0 +1,9 @@
+ollama==0.3.3              # Local inference client
+chromadb==0.5.20            # Vector database (with SQLite fallback)
+sentence-transformers==3.3.1  # Cross-encoder re-ranking
+streamlit==1.40.1           # Web UI framework
+PyMuPDF==1.24.14            # PDF text extraction
+langchain-community==0.3.7   # Text splitting utilities
+pytesseract==0.3.11         # OCR for image text extraction
+Pillow==10.4.0              # Image handling for OCR
+ruff==0.7.4                 # Linting
